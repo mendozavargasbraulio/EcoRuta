@@ -1,0 +1,812 @@
+[
+  {
+    "id": "raee-idea-crea",
+    "nombre": "Idea y Crea Reciclando",
+    "direccion": "Riberas del Río Atoyac 9, Col. Granjas y Huertos de Brenamiel, C.P. 68285",
+    "municipio": "San Jacinto Amilpas",
+    "categorias": [
+      "RAEE"
+    ],
+    "residuos_aceptados": "Residuos electrónicos y metales ferrosos y no ferrosos.",
+    "horario": "Sin confirmar",
+    "telefono": "951 177 4059",
+    "notas": "Autorización de SEMAEDESO 031/2024 con vigencia de 10 meses desde oct. 2024: confirma que siga vigente.",
+    "fuente": "Padrón de prestadores de servicios RME, SEMAEDESO (abr. 2025)",
+    "anio_dato": "2025"
+  },
+  {
+    "id": "raee-sanchez-cruz",
+    "nombre": "Acopio Lic. Arturo Sánchez Cruz",
+    "direccion": "Carretera a Puerto Escondido s/n, Col. Centro, C.P. 71270",
+    "municipio": "Ánimas Trujano",
+    "categorias": [
+      "RAEE"
+    ],
+    "residuos_aceptados": "Equipo eléctrico y electrónico (impresoras, escáneres, routers, reguladores, cámaras, decodificadores, switches), cables, papel, cartón, aluminio, PET, vidrio y metales.",
+    "horario": "Sin confirmar",
+    "telefono": "951 177 4059 / 951 117 3425",
+    "notas": "Autorización con vigencia de 6 meses desde ago. 2024: confirma que siga vigente.",
+    "fuente": "Padrón de prestadores de servicios RME, SEMAEDESO (abr. 2025)",
+    "anio_dato": "2025"
+  },
+  {
+    "id": "raee-atzompa",
+    "nombre": "Acopio Jesús Miguel Ramírez",
+    "direccion": "Calle San Jacinto s/n, Primera Sección, C.P. 71220",
+    "municipio": "Santa María Atzompa",
+    "categorias": [
+      "RAEE"
+    ],
+    "residuos_aceptados": "Equipos eléctricos y electrónicos, cables sin materiales peligrosos, PET, HDPE, PVC, PP, envases de plástico, papel y cartón, metales.",
+    "horario": "Sin confirmar",
+    "telefono": "951 420 9132",
+    "notas": "Autorización 003/2025 con vigencia de 6 meses desde feb. 2025: confirma que siga vigente.",
+    "fuente": "Padrón de prestadores de servicios RME, SEMAEDESO (abr. 2025)",
+    "anio_dato": "2025"
+  },
+  {
+    "id": "raee-recuperadora-zaachila",
+    "nombre": "Recuperadora de Desechos Reciclables de Oaxaca",
+    "direccion": "Av. Oaxaca 18, Col. Guillermo González Guardado",
+    "municipio": "Villa de Zaachila",
+    "categorias": [
+      "RAEE"
+    ],
+    "residuos_aceptados": "Computadoras, impresoras, lavadoras, licuadoras, planchas, televisores, hornos de microondas, refrigeradores; también PET, HDPE, polipropileno, cartón, vidrio, Tetra Pak, chatarra y papel.",
+    "horario": "Sin confirmar",
+    "telefono": "951 168 0570 / 951 199 0975",
+    "notas": "La fuente indica que cuenta con servicio de recolección.",
+    "fuente": "Blog Oaxaca Recicla, directorio de acopio (c. 2012-2013)",
+    "anio_dato": "2013"
+  },
+  {
+    "id": "raee-puerto-angel",
+    "nombre": "Acopio de aparatos electrónicos (junto al motel La Siesta)",
+    "direccion": "Carretera a Puerto Ángel s/n, junto al motel La Siesta",
+    "municipio": "Zona conurbada de Oaxaca",
+    "categorias": [
+      "RAEE"
+    ],
+    "residuos_aceptados": "Refrigeradores, enfriadores, hornos de microondas y computadoras. No recibe televisores.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Dato muy antiguo; la referencia de ubicación es aproximada.",
+    "fuente": "Blog Oaxaca Recicla, directorio de acopio (c. 2012-2013)",
+    "anio_dato": "2013"
+  },
+  {
+    "id": "raee-donacion-zaachila",
+    "nombre": "Recolección de basura electrónica Oaxaca",
+    "direccion": "Guelache 301, San Sebastián",
+    "municipio": "Villa de Zaachila",
+    "categorias": [
+      "RAEE"
+    ],
+    "residuos_aceptados": "Equipos de cómputo en desuso; se rehabilitan y se donan a estudiantes de escasos recursos.",
+    "horario": "Lun a Vie, 9:00 a 18:00",
+    "telefono": "951 394 5266",
+    "notas": "",
+    "fuente": "Sitio web recolecciondebasuraelectronica.com",
+    "anio_dato": ""
+  },
+  {
+    "id": "med-uabjo",
+    "nombre": "Facultad de Ciencias Químicas, UABJO (Laboratorio 15)",
+    "direccion": "Av. Universidad s/n, Col. Cinco Señores, Ciudad Universitaria",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos y sobrantes en contenedor certificado por SINGREM.",
+    "horario": "Lun a Vie, 9:00 a 18:00",
+    "telefono": "951 124 27 04 / 951 160 67 87",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "UABJO, comunicado de prensa (2022)",
+    "anio_dato": "2022"
+  },
+  {
+    "id": "med-hg-valdivieso",
+    "nombre": "Hospital General Dr. Aurelio Valdivieso",
+    "direccion": "Calzada Porfirio Díaz 400, Col. Reforma",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-urbano1",
+    "nombre": "Centro de Salud Urbano No. 1",
+    "direccion": "Mina esq. Díaz Ordaz 605, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-america",
+    "nombre": "Centro de Salud Colonia América",
+    "direccion": "Perú 310, Col. América Sur",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cessa-volcanes",
+    "nombre": "CESSA Colonia Volcanes",
+    "direccion": "Soconusco esq. Cofre de Perote s/n, Col. Volcanes",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-mexicapam",
+    "nombre": "Centro de Salud San Martín Mexicapam",
+    "direccion": "Mixcoatl s/n, Fracc. El Arroyo, San Martín Mexicapam",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-agustin",
+    "nombre": "Centro de Salud San Agustín de las Juntas",
+    "direccion": "Porfirio Díaz 405",
+    "municipio": "San Agustín de las Juntas",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-pueblo-nuevo",
+    "nombre": "Centro de Salud Pueblo Nuevo",
+    "direccion": "Marcos de los Santos s/n, Col. 9 de Mayo, Pueblo Nuevo",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-rosario",
+    "nombre": "Centro de Salud Fracc. El Rosario",
+    "direccion": "Calle 6 s/n, Fracc. El Rosario",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-xoxocotlan",
+    "nombre": "Centro de Salud Santa Cruz Xoxocotlán",
+    "direccion": "Av. Hidalgo esq. Hornos s/n",
+    "municipio": "Santa Cruz Xoxocotlán",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cessa-amilpas",
+    "nombre": "CESSA San Jacinto Amilpas",
+    "direccion": "Ramón S. Rodríguez 115",
+    "municipio": "San Jacinto Amilpas",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-hraeo",
+    "nombre": "Hospital Regional de Alta Especialidad de Oaxaca",
+    "direccion": "Aldama s/n",
+    "municipio": "San Bartolo Coyotepec",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-regulacion-sanitaria",
+    "nombre": "Dirección de Regulación y Fomento Sanitario (SSO)",
+    "direccion": "Colón 628, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-chapultepec",
+    "nombre": "Centro de Salud San Juan Chapultepec",
+    "direccion": "El Calvario s/n, Barrio La Cuevita",
+    "municipio": "San Juan Chapultepec",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-hospital-ninez",
+    "nombre": "Hospital de la Niñez Oaxaqueña",
+    "direccion": "Carretera Oaxaca-Puerto Ángel km 12.5",
+    "municipio": "San Bartolo Coyotepec",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-hospital-psiquiatrico",
+    "nombre": "Hospital Psiquiátrico «Cruz del Sur»",
+    "direccion": "Carretera Oaxaca-Puerto Escondido km 18, Reyes Mantecón",
+    "municipio": "San Bartolo Coyotepec",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-hg-huixtepec",
+    "nombre": "Hospital General de San Pablo Huixtepec «Dr. Manuel Velasco Suárez»",
+    "direccion": "Av. Dr. Jesús K. Rodríguez, Barrio La Guadalupe",
+    "municipio": "San Pablo Huixtepec",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-etla",
+    "nombre": "Centro de Salud Villa de Etla",
+    "direccion": "Zaragoza 16",
+    "municipio": "Villa de Etla",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cs-zaachila",
+    "nombre": "Centro de Salud Villa de Zaachila",
+    "direccion": "Cosijoeza 600 esq. Ñatipaa",
+    "municipio": "Villa de Zaachila",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cessa-tlalixtac",
+    "nombre": "CESSA Tlalixtac de Cabrera",
+    "direccion": "Camino del Rancho 713, Sección Segunda, Barrio San Miguel",
+    "municipio": "Tlalixtac de Cabrera",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-js1-valles",
+    "nombre": "Jurisdicción Sanitaria No. 1 «Valles Centrales»",
+    "direccion": "Puerto Escondido 708, Col. Eliseo Jiménez Ruiz",
+    "municipio": "Santa Cruz Xoxocotlán",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-js6-sierra",
+    "nombre": "Jurisdicción Sanitaria No. 6 «Sierra»",
+    "direccion": "2 de Abril 7",
+    "municipio": "Tlacolula de Matamoros",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-cendi7",
+    "nombre": "Centro de Atención de Desarrollo Infantil (CENDI) No. 7",
+    "direccion": "Palmeras esq. Amapolas s/n, Col. Reforma",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes (pastillas, cápsulas, ampolletas, jarabes, cremas, soluciones).",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-ahorro-hidalgo",
+    "nombre": "Farmacias del Ahorro (Hidalgo)",
+    "direccion": "Hidalgo 603, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-issste-jalatlaco",
+    "nombre": "Farmacia Clínica ISSSTE",
+    "direccion": "Blvd. Eduardo Vasconcelos 615, Col. Jalatlaco",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-omega-porfirio",
+    "nombre": "Farmacias Omega (Calzada Porfirio Díaz)",
+    "direccion": "Calzada Porfirio Díaz 1007, Col. Reforma",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-soriana-candiani",
+    "nombre": "Soriana Candiani (farmacia)",
+    "direccion": "Av. Jorge L. Tamayo 500, Ex Hacienda Candiani",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-aurrera-santa-rosa",
+    "nombre": "Bodega Aurrerá Santa Rosa (farmacia)",
+    "direccion": "Carretera Internacional 1708, Col. del Maestro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-chedraui-madero",
+    "nombre": "Chedraui Calzada Madero (farmacia)",
+    "direccion": "Calzada Madero 1332, Barrio Ex Marquezado",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-aurrera-montoya",
+    "nombre": "Bodega Aurrerá Montoya (farmacia)",
+    "direccion": "Carretera Nueva a Monte Albán 101, Col. Montoya",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-similares-independencia",
+    "nombre": "Farmacias de Similares (Independencia)",
+    "direccion": "Av. Independencia 307, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-walmart-simbolos",
+    "nombre": "Walmart Símbolos Patrios (farmacia)",
+    "direccion": "Av. Símbolos Patrios 1319, Agencia Candiani",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-mercado-abasto",
+    "nombre": "Farmacias del Mercado de Abasto",
+    "direccion": "Mercado de Abasto, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-ahorro-cerezos",
+    "nombre": "Farmacias del Ahorro (Cerezos)",
+    "direccion": "Cerezos 411, Col. Del Bosque",
+    "municipio": "Santa Lucía del Camino",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-similares-santa-anita",
+    "nombre": "Farmacias de Similares (Santa Anita)",
+    "direccion": "Av. Ferrocarril 18-B, Col. Santa Anita",
+    "municipio": "Santa Cruz Xoxocotlán",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-omega-eduardo-mata",
+    "nombre": "Farmacias Omega (Eduardo Mata)",
+    "direccion": "Av. Eduardo Mata 1912, local 7, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-similares-simbolos",
+    "nombre": "Farmacias de Similares (Símbolos Patrios)",
+    "direccion": "Av. Símbolos Patrios 701",
+    "municipio": "San Agustín de las Juntas",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "med-garcifarma",
+    "nombre": "Garcifarma",
+    "direccion": "Carretera a Puerto Ángel 6-D, Col. Centro",
+    "municipio": "Ánimas Trujano",
+    "categorias": [
+      "MEDICAMENTOS"
+    ],
+    "residuos_aceptados": "Medicamentos caducos o sobrantes en contenedor SINGREM.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Contenedor SINGREM: se gira la manivela, se colocan los medicamentos y se vuelve a girar.",
+    "fuente": "Servicios de Salud de Oaxaca y SINGREM, relación de contenedores (2015)",
+    "anio_dato": "2015"
+  },
+  {
+    "id": "pilas-jp-garcia",
+    "nombre": "Ponte las Pilas: J. P. García 103",
+    "direccion": "J. P. García 103, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "PILAS"
+    ],
+    "residuos_aceptados": "Pilas alcalinas y secas, recargables, de botón y de celular.",
+    "horario": "Sin confirmar",
+    "telefono": "951 516 3464",
+    "notas": "Programa piloto de acopio con botes de colores: verde para alcalinas y secas; rojo para recargables, de botón y de celular; gris para pilas 'piratas'. Dato muy antiguo: prioridad de verificación en campo.",
+    "fuente": "Blog Oaxaca Recicla, programa piloto Ponte las Pilas (c. 2012-2013)",
+    "anio_dato": "2013"
+  },
+  {
+    "id": "pilas-libres",
+    "nombre": "Ponte las Pilas: Libres 511-A",
+    "direccion": "Libres 511-A, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "PILAS"
+    ],
+    "residuos_aceptados": "Pilas alcalinas y secas, recargables, de botón y de celular.",
+    "horario": "Sin confirmar",
+    "telefono": "951 513 3288",
+    "notas": "Programa piloto de acopio con botes de colores: verde para alcalinas y secas; rojo para recargables, de botón y de celular; gris para pilas 'piratas'. Dato muy antiguo: prioridad de verificación en campo.",
+    "fuente": "Blog Oaxaca Recicla, programa piloto Ponte las Pilas (c. 2012-2013)",
+    "anio_dato": "2013"
+  },
+  {
+    "id": "pilas-sabinos",
+    "nombre": "Ponte las Pilas: Sabinos 402",
+    "direccion": "Sabinos 402, Col. Reforma",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "PILAS"
+    ],
+    "residuos_aceptados": "Pilas alcalinas y secas, recargables, de botón y de celular.",
+    "horario": "Sin confirmar",
+    "telefono": "951 512 9628",
+    "notas": "Programa piloto de acopio con botes de colores: verde para alcalinas y secas; rojo para recargables, de botón y de celular; gris para pilas 'piratas'. Dato muy antiguo: prioridad de verificación en campo.",
+    "fuente": "Blog Oaxaca Recicla, programa piloto Ponte las Pilas (c. 2012-2013)",
+    "anio_dato": "2013"
+  },
+  {
+    "id": "pilas-palacio-federal",
+    "nombre": "Ponte las Pilas: Palacio Federal",
+    "direccion": "Av. Independencia 709, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "PILAS"
+    ],
+    "residuos_aceptados": "Pilas alcalinas y secas, recargables, de botón y de celular.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Programa piloto de acopio con botes de colores: verde para alcalinas y secas; rojo para recargables, de botón y de celular; gris para pilas 'piratas'. Dato muy antiguo: prioridad de verificación en campo.",
+    "fuente": "Blog Oaxaca Recicla, programa piloto Ponte las Pilas (c. 2012-2013)",
+    "anio_dato": "2013"
+  },
+  {
+    "id": "pilas-murguia",
+    "nombre": "Ponte las Pilas: Murguía 800",
+    "direccion": "Murguía 800, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "PILAS"
+    ],
+    "residuos_aceptados": "Pilas alcalinas y secas, recargables, de botón y de celular.",
+    "horario": "Sin confirmar",
+    "telefono": "951 132 4080",
+    "notas": "Programa piloto de acopio con botes de colores: verde para alcalinas y secas; rojo para recargables, de botón y de celular; gris para pilas 'piratas'. Dato muy antiguo: prioridad de verificación en campo.",
+    "fuente": "Blog Oaxaca Recicla, programa piloto Ponte las Pilas (c. 2012-2013)",
+    "anio_dato": "2013"
+  },
+  {
+    "id": "pilas-ecologia-2018",
+    "nombre": "Dirección de Ecología y Sustentabilidad (campaña «Ponte las Pilas» 2018)",
+    "direccion": "Insurgentes 206, Col. Centro",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "PILAS"
+    ],
+    "residuos_aceptados": "Pilas alcalinas, salinas, de litio y de botón.",
+    "horario": "Sin confirmar",
+    "telefono": "951 132 4080",
+    "notas": "Campaña municipal de sept. a nov. de 2018 (las pilas se usaron para hacer macetas de concreto). Confirma que el centro de acopio siga recibiendo pilas. Este teléfono coincide con el de «Ponte las Pilas: Murguía 800».",
+    "fuente": "Ciudadanía Express, nota sobre la campaña «Ponte las Pilas» (2018)",
+    "anio_dato": "2018"
+  },
+  {
+    "id": "aceite-limpiemos",
+    "nombre": "Centro de Acopio de Aceite Usado «Oaxaca Limpio»",
+    "direccion": "",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "ACEITE"
+    ],
+    "residuos_aceptados": "Aceite vegetal usado de cocina. Recolección gratuita a domicilio o en negocios.",
+    "horario": "Recolección de lun a dom, 9:00 a 21:00 (se agenda por WhatsApp)",
+    "telefono": "",
+    "notas": "Sin sede fija. Contacto por la página de Facebook «Centro de Acopio de Aceite Usado Oaxaca Limpio».",
+    "fuente": "Página de Facebook del centro",
+    "anio_dato": ""
+  },
+  {
+    "id": "aceite-guiexhoba",
+    "nombre": "Guiexhoba Tecnología Ambiental",
+    "direccion": "",
+    "municipio": "Oaxaca de Juárez y Valles Centrales",
+    "categorias": [
+      "ACEITE"
+    ],
+    "residuos_aceptados": "Aceite vegetal usado de hogares y restaurantes; se convierte en biodiésel.",
+    "horario": "Sin confirmar",
+    "telefono": "",
+    "notas": "Reportó puntos de acopio en Tlalixtac de Cabrera, San Felipe del Agua y San Juan Chapultepec; falta confirmar direcciones.",
+    "fuente": "El Universal Oaxaca (2021)",
+    "anio_dato": "2021"
+  },
+  {
+    "id": "aceite-colmenares",
+    "nombre": "Recolector independiente de aceite (Jonathan Colmenares)",
+    "direccion": "",
+    "municipio": "Oaxaca de Juárez",
+    "categorias": [
+      "ACEITE"
+    ],
+    "residuos_aceptados": "Aceite de cocina usado; recolecta a domicilio o en un punto de encuentro y lo compra.",
+    "horario": "Sin confirmar",
+    "telefono": "951 188 4386",
+    "notas": "Contacto por llamada o WhatsApp. Nota publicada en 2022.",
+    "fuente": "NVI Noticias (2022)",
+    "anio_dato": "2022"
+  },
+  {
+    "id": "aceite-xaquixe",
+    "nombre": "Vidrio Artesanal Xaquixe",
+    "direccion": "Av. México, Lote 7A, Mz. D, Parque Industrial Oaxaca 2000, C.P. 68226",
+    "municipio": "Magdalena Apasco",
+    "categorias": [
+      "ACEITE"
+    ],
+    "residuos_aceptados": "Autorizado para recolectar aceite vegetal quemado y botellas de vidrio transparente.",
+    "horario": "Sin confirmar",
+    "telefono": "951 521 5812",
+    "notas": "Confirma si recibe a particulares o solo a negocios.",
+    "fuente": "Padrón de prestadores de servicios RME, SEMAEDESO (abr. 2025)",
+    "anio_dato": "2025"
+  }
+]

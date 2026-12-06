@@ -1,0 +1,9 @@
+{
+  "name": "ecoruta-oaxaca",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node servidor/inicio.mjs",
+    "admin": "node servidor/administrador.mjs"
+  }
+}
